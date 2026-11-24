@@ -1,7 +1,4 @@
 * Future transactions
-; 2026-11-11 Sale desk on Leboncoin
-;     Income:Resale                                350 EUR
-;     Assets:FR:CCF:Compte-Courant
 
 ; 2026-11-26 Income tax outstanding
 ;     Expenses:Taxes                              2439 EUR
@@ -11,6 +8,10 @@
 2026-11-05 * Allocation France Travail
     Assets:FR:CCF:Compte-Courant             4521.90 EUR
     Income:FR:FranceTravail
+
+2026-11-11 * Sale desk on Leboncoin
+    Assets:FR:BforBank:Compte-Courant            350 EUR
+    Income:Resale
 
 * Amex transactions
 2026-11-01 * HelloFresh
@@ -39,7 +40,7 @@
     Expenses:Food:Delivery                     22.97 EUR
     Liabilities:FR:Amex:Gold
 
-2026-11-10 Amex settlement
+2026-11-10 * Amex settlement
     Liabilities:FR:Amex:Gold                 1380.80 EUR
     Assets:FR:CCF:Compte-Courant
 
@@ -55,12 +56,28 @@
     Expenses:Shopping:Sport                    11.03 EUR
     Liabilities:FR:Amex:Gold
 
-2026-11-10 Cable clips
+2026-11-11 * Velib
+    Expenses:Transportation:Bikesharing            4 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-11-15 * Cable clips
     Expenses:Shopping                          15.95 EUR
     Liabilities:FR:Amex:Gold
 
-2026-11-11 * Velib
-    Expenses:Transportation:Bikesharing            4 EUR
+2026-11-16 * HelloFresh
+    Expenses:Food:Groceries                    49.98 EUR
+    Liabilities:FR:Amex:Gold                  -49.98 EUR
+    Expenses:Food:Groceries                   -24.99 EUR
+    Liabilities:Payables:Aurelie               24.99 EUR
+
+2026-11-22 * HelloFresh
+    Expenses:Food:Groceries                    49.98 EUR
+    Liabilities:FR:Amex:Gold                  -49.98 EUR
+    Expenses:Food:Groceries                   -24.99 EUR
+    Liabilities:Payables:Aurelie               24.99 EUR
+
+2026-11-22 * Deliveroo
+    Expenses:Food:Delivery                     22.35 EUR
     Liabilities:FR:Amex:Gold
 
 * Bforbank transactions
@@ -70,6 +87,10 @@
 
 2026-11-06 * Transfert to Revolut
     Assets:FR:Revolut:Personal:EUR              5.07 EUR
+    Assets:FR:BforBank:Compte-Courant
+
+2026-11-24 * Transfer to CCF
+    Assets:FR:CCF:Compte-Courant                 350 EUR
     Assets:FR:BforBank:Compte-Courant
 
 * Cash transactions
@@ -114,6 +135,36 @@
 2026-11-10 * Cigarettes
     Expenses:Cigarettes                        13.80 EUR
     Assets:Cash
+
+2026-11-14 * Tennis lesson RCTJ
+    Expenses:Health:Sport:Tennis                  40 EUR
+    Assets:Cash                                  -40 EUR
+    Expenses:Health:Sport:Tennis                 -20 EUR
+    Liabilities:Payables:Aurelie                  20 EUR
+
+2026-11-14 * Therapy
+    Expenses:Health:Therapy                       60 EUR
+    Assets:Cash
+
+2026-11-16 * Cleaning lady
+    Expenses:Home:Maintenance                     30 EUR
+    Assets:Cash                                  -30 EUR
+    Expenses:Home:Maintenance                    -15 EUR
+    Liabilities:Payables:Aurelie                  15 EUR
+
+2026-11-21 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:Cash
+
+2026-11-21 * Therapy
+    Expenses:Health:Therapy                       60 EUR
+    Assets:Cash
+
+2026-11-23 * Cleaning lady
+    Expenses:Home:Maintenance                     30 EUR
+    Assets:Cash                                  -30 EUR
+    Expenses:Home:Maintenance                    -15 EUR
+    Liabilities:Payables:Aurelie                  15 EUR
 
 * CCF transactions
 2026-11-01 * Cash withdrawal
@@ -199,6 +250,110 @@
 2026-11-10 * Aurelie settlement
     Assets:FR:CCF:Compte-Courant              531.48 EUR
     Liabilities:Payables:Aurelie
+
+2026-11-13 * Inner tube bike
+    Expenses:Shopping:Sport                    10.99 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-13 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-13 * Cash withdrawal
+    Assets:Cash                                  100 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-14 * Siseng lunch
+    Expenses:Food:Lunch                           15 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-14 * Dentiste Benichou
+    Expenses:Health:Dentist                    75.30 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-16 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-16 * Cafe
+    Expenses:Food:Cafe                          1.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-16 * Le Thermidor drinks with Glenn and Arnaud
+    Expenses:Entertainment:Social:Bars         24.60 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-16 * Toritcho Florent Nicolas
+    Expenses:Food:Restaurants                     27 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-16 * Cash withdrawal
+    Assets:Cash                                   30 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-17 * Drinks Falstasff Florent
+    Expenses:Entertainment:Social:Bars         21.78 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-17 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-17 * Navigo Liberte+ pass
+    Expenses:Transportation:PublicTransport     4.08 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-18 * CPAM refund dentist
+    Expenses:Health:Dentist                   -41.18 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-18 * On Air
+    Expenses:Health:Gym                        21.96 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-18 * Cash withdrawal
+    Assets:Cash                                   20 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-19 * Transfer Aurelie for Alu Rideau
+    Assets:FR:CCF:Compte-Courant              318.78 EUR
+    Liabilities:Payables:Aurelie
+
+2026-11-20 * Drinks with Aurelie
+    Expenses:Entertainment:Social:Bars         29.10 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-20 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-21 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-21 * Franprix
+    Expenses:Food:Groceries                    19.12 EUR
+    Assets:FR:CCF:Compte-Courant              -19.12 EUR
+    Expenses:Food:Groceries                    -9.56 EUR
+    Liabilities:Payables:Aurelie                9.56 EUR
+
+2026-11-22 * Transfer Alu Rideau
+    Expenses:Home:Maintenance                 318.78 EUR
+    Assets:FR:CCF:Compte-Courant             -318.78 EUR
+    Expenses:Home:Maintenance                -159.39 EUR
+    Liabilities:Payables:Aurelie              159.39 EUR
+
+2026-11-23 * Swimming pool Montreuil
+    Expenses:Health:Sport                          6 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-23 * Transfer to Revolut joint-account
+    Expenses:Home:Shared                         150 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-23 * Navigo Liberte+ phone
+    Expenses:Transportation:PublicTransport    72.24 EUR
+    Assets:FR:CCF:Compte-Courant
 
 * CCF LDDS transactions
 2026-11-02 * Transfer to CCF joint-account

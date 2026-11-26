@@ -355,6 +355,26 @@
     Expenses:Transportation:PublicTransport    72.24 EUR
     Assets:FR:CCF:Compte-Courant
 
+2026-11-24 * Swim cap
+    Expenses:Shopping:Sport                        4 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-24 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-24 * Carrefour City
+    Expenses:Food:Groceries                     5.04 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-24 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-25 * Dentist
+    Expenses:Health:Dentist                      380 EUR
+    Assets:FR:CCF:Compte-Courant
+
 * CCF LDDS transactions
 2026-11-02 * Transfer to CCF joint-account
     Equity:Capital:Huchon:Jean               1393.13 EUR

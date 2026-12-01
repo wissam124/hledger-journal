@@ -871,6 +871,23 @@ account Income:Notary                                                  ; type: R
     Assets:FR:CCF:Compte-Joint:Aurelie                 42.50 EUR
     Equity:Capital:Aurelie                            -42.50 EUR
 
+2026-12-01 * Virement Jean CCF compte-joint
+    [Stats:Assets:FR:CCF:Compte-Joint]                 1392.87 EUR
+    [Stats:Funding]                                   -1392.87 EUR
+    Assets:FR:CCF:Compte-Joint:Jean                    1392.87 EUR
+    Equity:Capital:Huchon:Jean                        -1392.87 EUR
+
+2026-12-01 * Virement Jean CCF compte-joint
+    [Stats:Assets:FR:CCF:Compte-Joint]                 27.50 EUR
+    [Stats:Funding]                                   -27.50 EUR
+    Assets:FR:CCF:Compte-Joint:Jean                    27.50 EUR
+    Equity:Capital:Huchon:Jean                        -27.50 EUR
+
+2026-12-01 * Virement Aurelie CCF compte-joint
+    [Stats:Assets:FR:CCF:Compte-Joint]                 1420.38 EUR
+    [Stats:Funding]                                   -1420.38 EUR
+    Assets:FR:CCF:Compte-Joint:Aurelie                 1420.38 EUR
+    Equity:Capital:Aurelie                            -1420.38 EUR
 
 
 ; Local Variables:

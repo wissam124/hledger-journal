@@ -1,9 +1,5 @@
 * Future transactions
 
-; 2026-11-26 Income tax outstanding
-;     Expenses:Taxes                              2439 EUR
-;     Assets:FR:CCF:Compte-Courant
-
 * Income
 2026-11-05 * Allocation France Travail
     Assets:FR:CCF:Compte-Courant             4521.90 EUR
@@ -11,6 +7,10 @@
 
 2026-11-11 * Sale desk on Leboncoin
     Assets:FR:BforBank:Compte-Courant            350 EUR
+    Income:Resale
+
+2026-11-24 * Sell cigarette
+    Assets:Cash                                    1 EUR
     Income:Resale
 
 * Amex transactions
@@ -80,6 +80,12 @@
     Expenses:Food:Delivery                     22.35 EUR
     Liabilities:FR:Amex:Gold
 
+2026-11-29 * HelloFresh
+    Expenses:Food:Groceries                    49.98 EUR
+    Liabilities:FR:Amex:Gold                  -49.98 EUR
+    Expenses:Food:Groceries                   -24.99 EUR
+    Liabilities:Payables:Aurelie               24.99 EUR
+
 * Bforbank transactions
 2026-11-02 * Overdraft interest adjustment
     Assets:FR:BforBank:Compte-Courant           0.07 EUR
@@ -92,6 +98,23 @@
 2026-11-24 * Transfer to CCF
     Assets:FR:CCF:Compte-Courant                 350 EUR
     Assets:FR:BforBank:Compte-Courant
+
+* Boursobank transactions
+2026-11-27 * Cafe and watter bottle BNF
+    Expenses:Food:Cafe                          4.30 EUR
+    Assets:FR:BoursoBank:Compte-Courant
+
+2026-11-30 * Afzali Ma chicken sandwich
+    Expenses:Food:Lunch                         6.50 EUR
+    Assets:FR:BoursoBank:Compte-Courant
+
+2026-11-30 * Cafe Port-Royal
+    Expenses:Food:Cafe                          1.50 EUR
+    Assets:FR:BoursoBank:Compte-Courant
+
+2026-11-30 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:BoursoBank:Compte-Courant
 
 * Cash transactions
 2026-11-01 * Tennis lesson with Edgard
@@ -160,11 +183,29 @@
     Expenses:Health:Therapy                       60 EUR
     Assets:Cash
 
+2026-11-21 * Tennis lesson RCTJ
+    Expenses:Health:Sport:Tennis                  40 EUR
+    Assets:Cash                                  -40 EUR
+    Expenses:Health:Sport:Tennis                 -20 EUR
+    Liabilities:Payables:Aurelie                  20 EUR
+
 2026-11-23 * Cleaning lady
     Expenses:Home:Maintenance                     30 EUR
     Assets:Cash                                  -30 EUR
     Expenses:Home:Maintenance                    -15 EUR
     Liabilities:Payables:Aurelie                  15 EUR
+
+2026-11-26 * Hairdresser
+    Expenses:PersonalCare:Hair                 11.50 EUR
+    Assets:Cash
+
+2026-11-30 * Beers with Symeon
+    Expenses:Entertainment:Social:Bars          5.80 EUR
+    Assets:Cash
+
+2026-11-30 * Beers with Symeon
+    Expenses:Entertainment:Social:Bars         11.60 EUR
+    Assets:Cash
 
 * CCF transactions
 2026-11-01 * Cash withdrawal
@@ -337,6 +378,14 @@
     Expenses:Food:Groceries                    -9.56 EUR
     Liabilities:Payables:Aurelie                9.56 EUR
 
+2026-11-21 * Cash withdrawal
+    Assets:Cash                                  110 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-21 * Cash withdrawal
+    Assets:Cash                                   20 EUR
+    Assets:FR:CCF:Compte-Courant
+
 2026-11-22 * Transfer Alu Rideau
     Expenses:Home:Maintenance                 318.78 EUR
     Assets:FR:CCF:Compte-Courant             -318.78 EUR
@@ -375,13 +424,55 @@
     Expenses:Health:Dentist                      380 EUR
     Assets:FR:CCF:Compte-Courant
 
+2026-11-26 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-26 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-26 * EuropCam
+    Expenses:Home                              38.40 EUR
+    Assets:FR:CCF:Compte-Courant              -38.40 EUR
+    Expenses:Home                             -19.20 EUR
+    Liabilities:Payables:Aurelie               19.20 EUR
+
+2026-11-26 * Income tax outstanding
+    Expenses:Taxes                              2439 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-27 * CPAM refund
+    Expenses:Health:Dentist                      -12 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-27 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-27 * Gums
+    Expenses:Food:Snack                         1.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-27 * SFR
+    Expenses:Subscriptions:MobilePhone         15.10 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-11-30 * Anthropic
+    Expenses:Subscriptions:Software            21.60 EUR
+    Assets:FR:CCF:Compte-Courant
+
 * CCF LDDS transactions
 2026-11-02 * Transfer to CCF joint-account
     Equity:Capital:Huchon:Jean               1393.13 EUR
     Assets:FR:CCF:LDDS
 
-20226-11-05 * Transfer to CCF joint-account
+2026-11-05 * Transfer to CCF joint-account
     Equity:Capital:Huchon:Jean                 42.50 EUR
+    Assets:FR:CCF:LDDS
+
+2026-11-29 * Transfer to CCF current account
+    Assets:FR:CCF:Compte-Courant                 300 EUR
     Assets:FR:CCF:LDDS
 
 * Revolut transactions
@@ -401,6 +492,18 @@
     Expenses:Health:Sport:Tennis                   7 EUR
     Assets:FR:Revolut:Personal:EUR
 
+2026-11-12 * Lunch boulangerie
+    Expenses:Food:Lunch                         9.90 EUR
+    Assets:FR:Revolut:Personal:EUR
+
+2026-11-22 * McDonald's
+    Expenses:Food:FastFood                     17.22 EUR
+    Assets:FR:Revolut:Personal:EUR
+
+2026-11-25 * Torbox
+    Expenses:Subscriptions:Streaming            4.60 EUR
+    Assets:FR:Revolut:Personal:EUR
+
 * Other liabilities
 2026-11-08 * Deco Sklum
     Expenses:Home:Furniture                    75.84 EUR
@@ -415,4 +518,14 @@
 2026-11-08 * Table basse
     Expenses:Home:Furniture                   822.86 EUR
     Expenses:Home:Furniture                  -411.43 EUR
+    Liabilities:Payables:Aurelie
+
+2026-11-28 * Birthday gift James
+    Expenses:GiftsCharity:Gifts                   30 EUR
+    Expenses:GiftsCharity:Gifts                  -15 EUR
+    Liabilities:Payables:Aurelie
+
+2026-11-29 * Double-face tape for alarm
+    Expenses:Home:Maintenance                  11.90 EUR
+    Expenses:Home:Maintenance                  -5.95 EUR
     Liabilities:Payables:Aurelie

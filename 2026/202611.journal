@@ -462,6 +462,12 @@
     Expenses:Subscriptions:Software            21.60 EUR
     Assets:FR:CCF:Compte-Courant
 
+2026-11-30 Mr Bricolage
+    Expenses:Home                             109.90 EUR
+    Assets:FR:CCF:Compte-Courant             -109.90 EUR
+    Expenses:Home                             -54.95 EUR
+    Liabilities:Payables:Aurelie               54.95 EUR
+
 * CCF LDDS transactions
 2026-11-02 * Transfer to CCF joint-account
     Equity:Capital:Huchon:Jean               1393.13 EUR

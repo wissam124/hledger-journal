@@ -1,0 +1,10 @@
+* Amex transactions
+
+* CCF transactions
+2026-12-01 * Refund Alan dentist
+    Expenses:Health:Dentist                     -200 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-01 * Refund Alan dentist xray
+    Expenses:Health:Dentist                   -38.12 EUR
+    Assets:FR:CCF:Compte-Courant

@@ -1,4 +1,64 @@
+* Income
+2026-12-04 * Allocation France Travail
+    Assets:FR:CCF:Compte-Courant             4521.90 EUR
+    Income:FR:FranceTravail
+
 * Amex transactions
+2026-12-06 * Amex gold subscription
+    Expenses:Finance:CreditCard                   16 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-06 * Deliveroo
+    Expenses:Food:Delivery                     24.74 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-07 * HelloFresh
+    Expenses:Food:Groceries                    49.98 EUR
+    Liabilities:FR:Amex:Gold                  -49.98 EUR
+    Expenses:Food:Groceries                   -24.99 EUR
+    Liabilities:Payables:Aurelie               24.99 EUR
+
+2026-12-07 * Tennis Compagnie | Wilson bag
+    Expenses:GiftsCharity:Gifts                38.07 EUR
+    Liabilities:FR:Amex:Gold
+
+* Bforbank transactions
+2026-12-03 * Franprix
+    Expenses:Food:Groceries                     0.99 EUR
+    Assets:FR:BforBank:Compte-Courant
+
+2026-12-03 * Cafe BNF
+    Expenses:Food:Cafe                          1.80 EUR
+    Assets:FR:BforBank:Compte-Courant
+
+2026-12-07 * Transfer Florent
+    Assets:FR:BforBank:Compte-Courant             50 EUR
+    Assets:Receivables:Florent
+
+2026-12-07 * Transfer back Florent
+    Assets:Receivables:Florent                    50 EUR
+    Assets:FR:BforBank:Compte-Courant
+
+2026-12-09 * Transfer Florent
+    Assets:FR:BforBank:Compte-Courant             800 EUR
+    Assets:Receivables:Florent
+
+2026-12-07 * Transfer back Florent
+    Assets:Receivables:Florent                    800 EUR
+    Assets:FR:BforBank:Compte-Courant
+
+* Cash transactions
+2026-12-03 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:Cash
+
+2026-12-07 * Therapy
+    Expenses:Health:Therapy                      120 EUR
+    Assets:Cash
+
+2026-12-09 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:Cash
 
 * CCF transactions
 2026-12-01 * Refund Alan dentist
@@ -8,3 +68,74 @@
 2026-12-01 * Refund Alan dentist xray
     Expenses:Health:Dentist                   -38.12 EUR
     Assets:FR:CCF:Compte-Courant
+
+2026-12-01 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-01 * Au P'tit Caprice
+    Expenses:Food:Lunch                        10.40 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-01 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-01 * Mr Bricolage
+    Expenses:Home                             109.90 EUR
+    Assets:FR:CCF:Compte-Courant             -109.90 EUR
+    Expenses:Home                             -54.95 EUR
+    Liabilities:Payables:Aurelie
+
+2026-12-01 * Cotisation CCF
+    Expenses:Finance:Bank                       8.75 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-02 * O'Poulet
+    Expenses:Food:Lunch                         6.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-02 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-02 * Transfer to BforBank
+    Assets:FR:BforBank:Compte-Courant             10 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-03 * Magali
+    Expenses:Food:Lunch                         9.30 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-03 * Cash withdrawal
+    Assets:Cash                                  140 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-04 * Cash withdrawal
+    Assets:Cash                                   20 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-07 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-08 * La Theiere
+    Expenses:Food:Restaurants                  25.75 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-08 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+* Revolut transactions
+2026-12-03 * Refund McDonald's
+    Assets:FR:Revolut:Personal:EUR             17.22 EUR
+    Expenses:Food:FastFood
+
+2026-12-05 * Beeminder
+    Expenses:Subscriptions:Software             4.69 EUR
+    Assets:FR:Revolut:Personal:EUR
+
+2026-12-05 * Lebara mobile
+    Expenses:Subscriptions:MobilePhone          6.09 EUR
+    Assets:FR:Revolut:Personal:EUR

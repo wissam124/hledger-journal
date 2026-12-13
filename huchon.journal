@@ -826,7 +826,7 @@ account Income:Notary                                                  ; type: R
     Assets:FR:CCF:Compte-Joint:Jean                  1393.13 EUR
     Equity:Capital:Huchon:Jean                      -1393.13 EUR
 
-2026-1-01 * Assurance Kereis
+2026-11-01 * Assurance Kereis
     [Stats:Assets:FR:CCF:Compte-Joint]               -237.63 EUR
     [Stats:Expenses:Finance:Mortgage:Insurance]       237.63 EUR
     Expenses:Finance:Mortgage:Insurance:Aurelie       118.81 EUR
@@ -888,6 +888,36 @@ account Income:Notary                                                  ; type: R
     [Stats:Funding]                                   -1420.38 EUR
     Assets:FR:CCF:Compte-Joint:Aurelie                 1420.38 EUR
     Equity:Capital:Aurelie                            -1420.38 EUR
+
+2026-12-01 * Assurance Kereis
+    [Stats:Assets:FR:CCF:Compte-Joint]               -237.09 EUR
+    [Stats:Expenses:Finance:Mortgage:Insurance]       237.09 EUR
+    Expenses:Finance:Mortgage:Insurance:Aurelie       118.55 EUR
+    Expenses:Finance:Mortgage:Insurance:Jean          118.54 EUR
+    Assets:FR:CCF:Compte-Joint:Aurelie               -118.55 EUR
+    Assets:FR:CCF:Compte-Joint:Jean                  -118.54 EUR
+
+2026-12-04 * Echeancier pret Novembre 2026
+    [Stats:Assets:FR:CCF:Compte-Joint]              -2548.66 EUR
+    [Stats:Liabilities:FR:CCF:Mortgage]              1172.72 EUR
+    [Stats:Expenses:Finance:Mortgage:Interest]       1375.94 EUR
+    Liabilities:FR:CCF:Mortgage:Aurelie               586.36 EUR
+    Liabilities:FR:CCF:Mortgage:Jean                  586.36 EUR
+    Expenses:Finance:Mortgage:Interest:Aurelie        687.97 EUR
+    Expenses:Finance:Mortgage:Interest:Jean           687.97 EUR
+    Assets:FR:CCF:Compte-Joint:Aurelie              -1274.33 EUR
+    Assets:FR:CCF:Compte-Joint:Jean                 -1274.33 EUR
+
+2026-12-07 * Facture EDF
+    [Stats:Assets:FR:CCF:Compte-Joint]                   -55 EUR
+    [Stats:Expenses:Home:Utilities:Electricity]           55 EUR
+    Expenses:Home:Utilities:Electricity:Aurelie        27.50 EUR
+    Expenses:Home:Utilities:Electricity:Jean           27.50 EUR
+    Assets:FR:CCF:Compte-Joint:Aurelie                -27.50 EUR
+    Assets:FR:CCF:Compte-Joint:Jean                   -27.50 EUR
+
+
+
 
 
 ; Local Variables:

@@ -12,14 +12,38 @@
     Expenses:Food:Delivery                     24.74 EUR
     Liabilities:FR:Amex:Gold
 
+2026-12-07 * Tennis Compagnie | Wilson bag
+    Expenses:GiftsCharity:Gifts                38.07 EUR
+    Liabilities:FR:Amex:Gold
+
 2026-12-07 * HelloFresh
     Expenses:Food:Groceries                    49.98 EUR
     Liabilities:FR:Amex:Gold                  -49.98 EUR
     Expenses:Food:Groceries                   -24.99 EUR
     Liabilities:Payables:Aurelie               24.99 EUR
 
-2026-12-07 * Tennis Compagnie | Wilson bag
-    Expenses:GiftsCharity:Gifts                38.07 EUR
+2026-12-10 * Uber
+    Expenses:Transportation:Taxi               14.95 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-10 * Amazon | Notebooks
+    Expenses:Misc                              18.27 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-11 * Velib
+    Expenses:Transportation:Bikesharing            3 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-13 Bsport | Re-Set for Isky and Arnaud
+    Expenses:GiftsCharity:Gifts                   78 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-13 Bsport | Re-Set
+    Expenses:Entertainment                        39 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-13 Technifibre
+    Expenses:GiftsCharity:Gifts                54.99 EUR
     Liabilities:FR:Amex:Gold
 
 * Bforbank transactions
@@ -57,6 +81,14 @@
     Assets:Cash
 
 2026-12-09 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:Cash
+
+2026-12-08 * Discretionary
+    Expenses:PersonalCare:Discretionary          180 EUR
+    Assets:Cash
+
+2026-12-11 * Cigarettes
     Expenses:Cigarettes                        13.50 EUR
     Assets:Cash
 
@@ -125,6 +157,34 @@
 
 2026-12-08 * Cigarettes
     Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-10 * Cash withdrawal
+    Assets:Cash                                  180 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-11 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-11 * Amex settlement
+    Liabilities:FR:Amex:Gold                  323.79 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-11 * Cash withdrawal
+    Assets:Cash                                   20 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-12 * O'Poulet
+    Expenses:Food:Lunch                            9 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-12 * Hoxton
+    Expenses:Entertainment:Social:Bars            32 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-13 * Transfer to Revolut
+    Assets:FR:Revolut:Personal:EUR                10 EUR
     Assets:FR:CCF:Compte-Courant
 
 * Revolut transactions

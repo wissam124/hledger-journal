@@ -34,16 +34,20 @@
     Expenses:Transportation:Bikesharing            3 EUR
     Liabilities:FR:Amex:Gold
 
-2026-12-13 Bsport | Re-Set for Isky and Arnaud
+2026-12-13 * Technifibre
+    Expenses:GiftsCharity:Gifts                54.99 EUR
+    Liabilities:FR:Amex:Gold
+
+2026-12-13 * Bsport | Re-Set for Isky and Arnaud
     Expenses:GiftsCharity:Gifts                   78 EUR
     Liabilities:FR:Amex:Gold
 
-2026-12-13 Bsport | Re-Set
+2026-12-13 * Bsport | Re-Set
     Expenses:Entertainment                        39 EUR
     Liabilities:FR:Amex:Gold
 
-2026-12-13 Technifibre
-    Expenses:GiftsCharity:Gifts                54.99 EUR
+2026-12-16 * Deliveroo
+    Expenses:Food:Delivery                     10.82 EUR
     Liabilities:FR:Amex:Gold
 
 * Bforbank transactions
@@ -89,6 +93,16 @@
     Assets:Cash
 
 2026-12-11 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:Cash
+
+2026-12-14 * Cleaning lady
+    Expenses:Home:Maintenance                     30 EUR
+    Assets:Cash                                  -30 EUR
+    Expenses:Home:Maintenance                    -15 EUR
+    Liabilities:Payables:Aurelie                  15 EUR
+
+2026-12-19 * Cigarettes
     Expenses:Cigarettes                        13.50 EUR
     Assets:Cash
 
@@ -187,6 +201,120 @@
     Assets:FR:Revolut:Personal:EUR                10 EUR
     Assets:FR:CCF:Compte-Courant
 
+2026-12-13 * Transfer to Florent
+    Assets:Receivables:Florent                   100 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-13 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-13 * Fisherman's Friend
+    Expenses:Food:Snack                         2.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-14 * Cash withdrawal
+    Assets:Cash                                   30 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-14 * Crousty Lunch BNF
+    Expenses:Food:FastFood                        10 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-14 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-15 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-15 * Restaurant with Alexandra
+    Expenses:Food:Restaurants                     47 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-15 * Transfer to Florent
+    Assets:Receivables:Florent                  4900 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-15 * Cafe des Arts
+    Expenses:Entertainment:Social:Bars          9.90 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-15 * O'Poulet
+    Expenses:Food:Lunch                         6.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * Fisherman's Friend
+    Expenses:Food:Snack                         2.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * The Highlander
+    Expenses:Entertainment:Social:Bars            21 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * Transfer to CCF joint-account
+    Equity:Capital:Huchon:Jean                561.35 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * Transfer to Florent
+    Assets:Receivables:Florent                  7500 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * Transfer to Florent
+    Assets:Receivables:Florent                  7500 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-16 * On Air
+    Expenses:Health:Gym                        31.96 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-17 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-17 * Transfer to Revolut joint account
+    Expenses:Home:Shared                         150 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-18 * Drinks with Aurelie
+    Expenses:Entertainment:Social:Bars            12 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-18 * Carrefour City
+    Expenses:Food:Groceries                    10.96 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-18 * Navigo Liberte+
+    Expenses:Transportation:PublicTransport    52.64 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-19 * Cigarettes
+    Expenses:Cigarettes                        13.50 EUR
+    Assets:FR:CCF:Compte-Courant
+
+2026-12-19 * Restaurant Amarante with Florent Henri
+    Expenses:Food:Restaurants                     58 EUR
+    Assets:FR:CCF:Compte-Courant
+
+* CCF Livret A
+2026-12-13 * Transfer to CCF current-account
+    Assets:FR:CCF:Compte-Courant              20,000 EUR
+    Assets:FR:CCF:LivretA
+
+* CCF LDDS
+2026-12-01 * Transfer to CCF joint-account
+    Equity:Capital:Huchon:Jean               1392.87 EUR
+    Assets:FR:CCF:LDDS
+
+2026-12-01 * Transfer to CCF joint-account
+    Equity:Capital:Huchon:Jean                 27.50 EUR
+    Assets:FR:CCF:LDDS
+
 * Revolut transactions
 2026-12-03 * Refund McDonald's
     Assets:FR:Revolut:Personal:EUR             17.22 EUR
@@ -198,4 +326,12 @@
 
 2026-12-05 * Lebara mobile
     Expenses:Subscriptions:MobilePhone          6.09 EUR
+    Assets:FR:Revolut:Personal:EUR
+
+2026-12-14 * Beeminder
+    Expenses:Subscriptions:Software             4.66 EUR
+    Assets:FR:Revolut:Personal:EUR
+
+2026-12-14 * Beeminder
+    Expenses:Subscriptions:Software             4.66 EUR
     Assets:FR:Revolut:Personal:EUR

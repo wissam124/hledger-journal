@@ -475,7 +475,7 @@
     Equity:Capital:Huchon:Jean                 42.50 EUR
     Assets:FR:CCF:LDDS
 
-2026-11-29 * Transfer to CCF current account
+2026-11-29 * Transfer to CCF current-account
     Assets:FR:CCF:Compte-Courant                 300 EUR
     Assets:FR:CCF:LDDS
 

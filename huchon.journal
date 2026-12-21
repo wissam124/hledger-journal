@@ -897,7 +897,7 @@ account Income:Notary                                                  ; type: R
     Assets:FR:CCF:Compte-Joint:Aurelie               -118.55 EUR
     Assets:FR:CCF:Compte-Joint:Jean                  -118.54 EUR
 
-2026-12-04 * Echeancier pret Novembre 2026
+2026-12-04 * Echeancier pret Decembre 2026
     [Stats:Assets:FR:CCF:Compte-Joint]              -2548.66 EUR
     [Stats:Liabilities:FR:CCF:Mortgage]              1172.72 EUR
     [Stats:Expenses:Finance:Mortgage:Interest]       1375.94 EUR
